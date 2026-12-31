@@ -1,0 +1,105 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #e8e8ee;
+  background: #1b1d23;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 22rem;
+  grid-template-rows: 100vh;
+}
+
+#view {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  cursor: grab;
+}
+
+#view canvas {
+  display: block;
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: #242730;
+  overflow-y: auto;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+p {
+  margin: 0;
+}
+
+#moves {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.4rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #444957;
+  border-radius: 6px;
+  background: #2f333e;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3d4250;
+}
+
+#length {
+  width: 5rem;
+}
+
+#sequence {
+  flex: 1;
+  min-width: 0;
+}
+
+#state,
+.hint {
+  font-size: 0.8rem;
+  color: #9a9fb0;
+  overflow-wrap: anywhere;
+}
+
+#error {
+  color: #ff7b7b;
+}
+
+@media (max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+    grid-template-rows: 60vh auto;
+  }
+}
