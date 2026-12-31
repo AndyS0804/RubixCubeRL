@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rubik's Cube RL</title>
+  </head>
+  <body>
+    <main>
+      <div id="view"></div>
+      <aside>
+        <h1>Rubik's Cube RL</h1>
+        <p id="status">Connecting…</p>
+        <p id="error" role="alert"></p>
+        <div id="moves"></div>
+        <p class="hint">Keyboard: U R F D L B (Shift for the inverse). Drag to rotate the view.</p>
+        <form id="scramble">
+          <input id="length" type="number" min="0" max="1000" value="20" required aria-label="Scramble length" />
+          <button>Scramble</button>
+          <button type="button" id="reset">Reset</button>
+        </form>
+        <p id="last-scramble" class="hint"></p>
+        <form id="sequence-form">
+          <input id="sequence" placeholder="R U R' U'" aria-label="Move sequence" />
+          <button>Play</button>
+        </form>
+        <p id="state"></p>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
